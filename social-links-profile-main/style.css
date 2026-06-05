@@ -1,0 +1,85 @@
+:root{
+    --Green: hsl(75, 94%, 57%);
+--White: hsl(0, 0%, 100%);
+--Grey-700: hsl(0, 0%, 20%);
+--Grey-800: hsl(0, 0%, 12%);
+--Grey-900: hsl(0, 0%, 8%);
+}
+
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: "Inter";
+}
+ body{
+    background-color: var(--Grey-900);
+    color: var(--White);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    margin:80px 20px;
+ }
+ .card{
+    background-color: var(--Grey-800);
+    min-height: 500px;
+    max-width: 380px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 30px;
+    gap:1em;
+    border-radius: 1em;;
+    text-align: center;
+
+ }
+ 
+ .image{
+    max-width: 80px;
+    border-radius: 50%;
+    
+ }
+
+ .card .location{
+    margin-top: 3px;
+    color: var(--Green);
+    font-size: 15px;
+ }
+
+.links{
+    display:flex;
+    flex-direction: column;
+    text-align: center;
+    gap:1em;
+}
+
+.card .desc{
+    font-size: 15px;
+    margin:20px;
+}
+
+.links{
+    width: 100%;
+    
+}
+
+.links a{
+    
+    background-color: var(--Grey-700);
+    color: var(--White);
+    text-decoration: none;
+    padding: 15px 20px;
+    width:100%;
+    border-radius: 0.5em;
+    transition: 0.3s;
+
+}
+.links a:hover{
+    transform:scale(1.1);
+    color: var(--Grey-700);
+    background: var(--White);
+}
+
